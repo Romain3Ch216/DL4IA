@@ -1,0 +1,24 @@
+[project]
+name = "what-do-cnn-vit-see"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Romain", email = "romain.thoreau@agroparistech.fr" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "jpeg4py>=0.1.4",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+what-do-cnn-vit-see = "what_do_cnn_vit_see:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
