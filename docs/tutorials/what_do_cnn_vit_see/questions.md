@@ -5,7 +5,7 @@
 
 #### TODO 1
 
-Complete the function `n_params`. Iterate over the model parameters, and return the total number of parameters.
+Complete the function `n_params`. Iterate over the model parameters with the `parameters` method, and return the total number of parameters.
 
 #### Question 1
 
@@ -30,3 +30,25 @@ Complete the function `prepare_CLS_attention`, and plot the attention of the [CL
 #### Question 4
 
 What can you tell about the attention maps?
+
+#### TODO 4
+
+Complete the functions `apply_bottleneck` and `get_activation_map` in order to compute the activation maps of the ResNet.
+
+#### Question 5
+
+What can you tell about the activation maps in regards to the ViT attention maps?
+
+#### TODO 5
+
+Complete the function `get_activation_score`, and plot the first 10 images that most strongly activate the 2nd and 40th convolutional kernels of the last layer. Try other kernels.
+
+#### TODO 6
+
+Complete the function `get_attention_score`, and plot the first 5 images that most strongly activate the attention heads of the last layer.
+
+#### Question 6
+
+Comment the difference between ViTs and CNNs. Remember that neither one of them was trained on ImageNet, or on a supervised data set!
+
+What is the value of the Centered Kernal Alignment between representations of the ViT and of the ResNet?
