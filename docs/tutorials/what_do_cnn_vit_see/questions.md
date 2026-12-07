@@ -1,7 +1,32 @@
-# What do Convolutional Neural Networks and Vision Transformers see?
+# Analysis and interpretation of Convolutional Neural Networks and Vision Transformers
 
+In this tutorial, you will analyze and compare how Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) work. You will implement techniques to interpret and get insights on the models' inner working from simple visualisation of attention (ViTs) and activation (CNNs) maps, to more sophisticated analysis introduced in [1].
 
-*In this tutorial, you will compare how Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) work. You will implement techniques to interpret / get insights on the models' inner working from simple visualisation of attention (ViTs) and activation (CNNs) maps, to more sophisticated metrics based on recent literature (see references below).*
+**Overview of the notebook:**
+
+* 1. Image-scale interpretation
+    * 1.1. Vision Transformers
+    * 1.2. Convolutional Neural Networks
+* 2. Parameter and feature visualization
+    * 2.1. Convolutional kernels
+    * 2.2. Feature visualization via activation maximization
+* 3. Representation structure of ViTs and CNNs
+    * 3.1. Similarity of representations with Centered Kernel Alignment
+    * 3.2. Effective receptive fields 
+
+Some recaps about CNNs and ViTs are included in the notebook, but the notebook alone may not be enough to answer the questions. Refer to the lecture notes and to the papers themselves. **Obviously, any LLM can complete the code. If you want this tutorial to be useful, do it yourself!**
+
+**References:**
+
+[1] Raghu, M., Unterthiner, T., Kornblith, S., Zhang, C., & Dosovitskiy, A. (2021). **Do vision transformers see like convolutional neural networks?**. Advances in neural information processing systems, 34, 12116-12128.
+
+[2] Luo, W., Li, Y., Urtasun, R., & Zemel, R. (2016). **Understanding the effective receptive field in deep convolutional neural networks**. Advances in neural information processing systems, 29.
+
+[3] Caron, M., Touvron, H., Misra, I., Jégou, H., Mairal, J., Bojanowski, P., & Joulin, A. (2021, October). **Emerging properties in self-supervised vision transformers**. In 2021 IEEE/CVF international conference on computer vision (ICCV) (pp. 9630-9640). IEEE.
+
+[4] Dosovitskiy, A. (2020). **An image is worth 16x16 words: Transformers for image recognition at scale**. In 2021 International Conference on Learning Representations (ICLR).
+
+[5] Kornblith, S., Norouzi, M., Lee, H., & Hinton, G. (2019, May). **Similarity of neural network representations revisited**. In International conference on machine learning (pp. 3519-3529). PMlR.
 
 #### TODO 1
 
@@ -83,6 +108,6 @@ Complete the function `resnet_receptive_field` to reproduce the Figure 6 of [], 
 
 What can you tell about the effective receptive fields of ResNets and ViTs?
 
-#### Bonus questions
+#### Bonus question
 
 Are CNNs / ViTs sensitive to colors?

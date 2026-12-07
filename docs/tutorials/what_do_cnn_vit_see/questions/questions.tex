@@ -1,0 +1,253 @@
+\documentclass[11pt,a4paper]{article}
+
+% ------------------------------------------------------------------
+% CNN / ViT interpretation tutorial — answer sheet
+% Style: plain, monochrome, Stanford CS lecture notes look
+% (Computer Modern, small-caps section headers, hairline rules,
+%  no colors anywhere in the document)
+% ------------------------------------------------------------------
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{babel}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[round]{natbib}
+
+% ------------------------------------------------------------------
+% Monochrome boxes: TODO, Question, Answer space
+% ------------------------------------------------------------------
+\usepackage{framed}
+
+% --- TODO: plain header line with a hairline rule underneath ---
+\newcounter{todoctr}
+\newenvironment{todo}[1][]{%
+  \par\medskip\noindent
+  \refstepcounter{todoctr}%
+  \ifx\\#1\\%
+    \textbf{TODO \arabic{todoctr}.}\hspace{0.6em}\ignorespaces
+  \else
+    \textbf{TODO #1.}\hspace{0.6em}\ignorespaces
+  \fi
+}{\par\medskip}
+
+% --- Question: numbered, indented like a theorem statement ---
+\newcounter{questctr}
+\newtheoremstyle{plainq}%
+  {10pt}{10pt}%
+  {\itshape}{}{\bfseries}{.}{ }{}
+\theoremstyle{plainq}
+\newtheorem{question}{Question}
+
+% --- Answer space: a box with hairline rules, fixed height ---
+% usage: \begin{answerspace}{height, e.g. 4cm}
+\newenvironment{answerspace}[1]{%
+  \par\noindent
+  \begin{minipage}{\linewidth}
+  \vspace{2pt}\hrule height 0.4pt
+  \vspace{3pt}\hfill\textsc{}\hfill\mbox{}\par
+  \vspace{#1}%
+  \end{minipage}\par\medskip
+}
+
+% Stanford-notes-like sectioning: small caps, hairline rules
+\usepackage{titlesec}
+\titleformat{\section}
+  {\large\scshape\raggedright}
+  {\thesection}{0.6em}{}
+  [\vspace{1pt}\titlerule\vspace{2pt}]
+\titleformat{\subsection}
+  {\normalsize\bfseries\itshape\raggedright}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{18pt plus 4pt minus 2pt}{8pt plus 2pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 3pt minus 2pt}{5pt}
+
+% ------------------------------------------------------------------
+\title{\textbf{Analysis and Interpretation of \\ Convolutional Neural Networks and Vision Transformers}}
+\author{Deep Learning for Image Analysis \\ AgroParisTech -- IODAA}
+\date{December 2026}
+
+\begin{document}
+
+% --- Student name, top-left corner ---
+
+\maketitle
+
+\noindent
+\textsc{Name:} \rule[-2pt]{6.5cm}{0.4pt}\hfill
+\textsc{Date:} \rule[-2pt]{3cm}{0.4pt} \vspace{0.5cm}
+
+\noindent In this tutorial, you will analyze and compare how Convolutional Neural Networks (CNNs) and Vision Transformers (ViTs) work. You will implement techniques to interpret and get insights on the models' inner working, from simple visualisation of attention (ViTs) and activation (CNNs) maps, to more sophisticated analysis introduced in~\cite{raghu2021}.
+
+\medskip
+\noindent Some recaps about CNNs and ViTs are included in the notebook, but the notebook alone may not be enough to answer the questions. Refer to the lecture notes and to the papers themselves. \textbf{Obviously, any LLM can complete the code. If you want this tutorial to be useful, do it yourself!}
+
+
+% ===============================================================
+\section{Image-scale interpretation}
+
+\subsection{Vision Transformers}
+
+\begin{todo}
+Complete the function \texttt{n\_params}. Iterate over the model parameters with the \texttt{parameters} method, and return the total number of parameters.
+\end{todo}
+
+\begin{question}
+How many parameters does the ViT have?
+\end{question}
+\begin{answerspace}{1.2cm}
+\end{answerspace}
+
+\begin{question}
+What will be the size of the attention maps?
+\end{question}
+\begin{answerspace}{1.2cm}
+\end{answerspace}
+
+\begin{todo}
+Complete the functions \texttt{apply\_self\_attention} and \texttt{get\_self\_attention}.
+\end{todo}
+
+\begin{question}
+How many skip connections are there in one layer of the ViT?
+\end{question}
+\begin{answerspace}{1.2cm}
+\end{answerspace}
+
+\begin{todo}
+Complete the function \texttt{prepare\_CLS\_attention}, and plot the attention of the \texttt{[CLS]} token with respect to the patches for the first and last layer of the ViT.
+\end{todo}
+
+\begin{question}
+What can you tell about the attention maps?
+\end{question}
+\begin{answerspace}{4.2cm}
+\end{answerspace}
+
+\subsection{Convolutional Neural Networks}
+
+\begin{todo}
+Complete the functions \texttt{apply\_bottleneck} and \texttt{get\_activation\_map} in order to compute the activation maps of the ResNet.
+\end{todo}
+
+\begin{question}
+What can you tell about the activation maps in regards to the ViT attention maps?
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+% ===============================================================
+\section{Parameter and feature visualization}
+
+\subsection{Feature visualization via activation maximization}
+
+\begin{todo}
+Complete the function \texttt{get\_activation\_score}, and plot the first 10 images that most strongly activate the 2nd and 40th convolutional kernels of the last layer. Try other kernels.
+\end{todo}
+
+\begin{question}
+Which features do the 2nd and 40th convolutional kernels of the last layer of the ResNet activate?
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+
+\begin{todo}
+Complete the function \texttt{get\_attention\_score}, and plot the first 5 images that most strongly activate the attention heads of the last layer.
+\end{todo}
+
+\begin{question}
+Comment the difference between ViTs and CNNs. Remember that neither one of them was trained on ImageNet, or on a supervised data set!
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+% ===============================================================
+\section{Representation structure of ViTs and CNNs}
+
+\subsection{Similarity of representations with Centered Kernel Alignment}
+
+\begin{todo}
+Complete the functions \texttt{centered\_gram\_matrix}, \texttt{hilbert\_schmidt\_independence\_criterion}, and \texttt{CKA}.
+\end{todo}
+
+\begin{question}
+What is the value of the Centered Kernel Alignment between representations of the ViT and of the ResNet?
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+\begin{todo}
+Complete the \texttt{get\_vit\_int\_embs} and \texttt{get\_cnn\_int\_embs} functions. How can you obtain image-level embeddings with a reasonable dimension?
+\end{todo}
+
+\begin{question}
+Comment the similarity of embeddings across layers. Are there differences between the ViT and the ResNet? Is the figure similar to the figure of the paper?
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+\begin{todo}[{9 (TODO / Question)}]
+How can we further compare the ViT and the ResNet?
+\end{todo}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+\subsection{Effective receptive fields}
+
+\begin{todo}[10]
+Complete the function \texttt{resnet\_receptive\_field} to reproduce the Figure~6 of~\cite{raghu2021}, following the definition of the effective receptive field in~\cite{luo2016}. Then, do the same for ViTs by completing the functions \texttt{get\_vit\_center\_embs} and \texttt{vit\_receptive\_field}.
+\end{todo}
+
+\begin{question}
+What can you tell about the effective receptive fields of ResNets and ViTs?
+\end{question}
+\begin{answerspace}{3.2cm}
+\end{answerspace}
+
+\section*{Bonus question}
+
+\begin{question}
+Are CNNs / ViTs sensitive to colors?
+\end{question}
+\begin{answerspace}{5.2cm}
+\end{answerspace}
+
+% ---------------------------------------------------------------
+\bibliographystyle{plainnat}
+\begin{thebibliography}{9}
+
+\bibitem[Raghu et al.(2021)]{raghu2021}
+Raghu, M., Unterthiner, T., Kornblith, S., Zhang, C., \& Dosovitskiy, A.
+\newblock Do vision transformers see like convolutional neural networks?
+\newblock \emph{Advances in Neural Information Processing Systems}, 34, 12116--12128, 2021.
+
+\bibitem[Luo et al.(2016)]{luo2016}
+Luo, W., Li, Y., Urtasun, R., \& Zemel, R.
+\newblock Understanding the effective receptive field in deep convolutional neural networks.
+\newblock \emph{Advances in Neural Information Processing Systems}, 29, 2016.
+
+\bibitem[Caron et al.(2021)]{caron2021}
+Caron, M., Touvron, H., Misra, I., Jégou, H., Mairal, J., Bojanowski, P., \& Joulin, A.
+\newblock Emerging properties in self-supervised vision transformers.
+\newblock \emph{ICCV}, 9630--9640, 2021.
+
+\bibitem[Dosovitskiy et al.(2020)]{dosovitskiy2020}
+Dosovitskiy, A., Beyer, L., Kolesnikov, A., et al.
+\newblock An image is worth 16x16 words: Transformers for image recognition at scale.
+\newblock \emph{ICLR}, 2021.
+
+\bibitem[Kornblith et al.(2019)]{kornblith2019}
+Kornblith, S., Norouzi, M., Lee, H., \& Hinton, G.
+\newblock Similarity of neural network representations revisited.
+\newblock \emph{ICML}, 3519--3529, 2019.
+
+\end{thebibliography}
+
+\end{document}
