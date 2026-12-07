@@ -22,9 +22,9 @@ Schedule (Second edition, 2027)
 +--------------------------------------------+--------------------------------------------------------------------------+
 | Wednesday, 13. January 2027, 14:00–17:30   | Hallucinations and instabilities in MRI reconstruction                   |
 +--------------------------------------------+--------------------------------------------------------------------------+
-| Friday, 15. January 2027, 14:00–17:30      | Self-supervised learning of visual representations - Part I              |
+| Friday, 15. January 2027, 14:00–17:30      | Self-supervised learning of visual representations                       |
 +--------------------------------------------+--------------------------------------------------------------------------+
-| Monday, 18. January 2027, 09:00–12:30      | Self-supervised learning of visual representations - Part II             |
+| Monday, 18. January 2027, 09:00–12:30      | Self-supervised learning of multimodal representations                   |
 +--------------------------------------------+--------------------------------------------------------------------------+
 | Tuesday, 19. January 2027, 09:00–12:30     | Evaluation (written test + practical test)                               |
 +--------------------------------------------+--------------------------------------------------------------------------+
