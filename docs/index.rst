@@ -37,7 +37,7 @@ Lectures
    :caption: Tutorials
    :maxdepth: 1
 
-   tutorials/what_do_cnn_vite_see/what_do_cnn_vite_see.ipynb
+   tutorials/what_do_cnn_vit_see/what_do_cnn_vit_see.ipynb
 
 The tutorials are based on recent publications in top-tier scientific journals or conferences. 
 They reproduce parts or variants of their numerical experiments.
