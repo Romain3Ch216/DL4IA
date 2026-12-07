@@ -57,10 +57,23 @@ Comment the difference between ViTs and CNNs. Remember that neither one of them 
 
 #### TODO 7
 
-Complete the 
+Complete the functions `centered_gram_matrix`, `hilbert_schmidt_independence_criterion`, and `CKA`. 
+
+#### Question 7
 
 What is the value of the Centered Kernal Alignment between representations of the ViT and of the ResNet?
 
+#### TODO 8
+
+Complete the `get_vit_int_embs` and `get_cnn_int_embs` functions. How can you obtain image-level embeddings with a reasonable dimension?
+
+#### Question 8
+
+Comment the similarity of embeddings across layers. Are there differences between the ViT and the ResNet? Is the figure similar to the figure of the paper?
+
+#### TODO / Question 9
+
+How can we further compare the ViT and the ResNet? 
 
 #### Bonus questions
 
