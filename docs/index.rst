@@ -16,7 +16,7 @@ Schedule (Second edition, 2027)
 | Tuseday, 15. December 2026, 14:00–17:30    | Analysis and interpretation of Convolutional Neural Networks             |
 |                                            | and Vision Transformers                                                  |
 +--------------------------------------------+--------------------------------------------------------------------------+
-| Monday, 4. January 2027, 09:00–12:30       | Explicability of vision models                                           |
+| Monday, 4. January 2027, 09:00–12:30       | Explicability of computer vision models                                  |
 +--------------------------------------------+--------------------------------------------------------------------------+
 | Tuesday, 5. January 2027, 09:00–12:30      | Deep Learning for medical image restoration                              |
 +--------------------------------------------+--------------------------------------------------------------------------+
