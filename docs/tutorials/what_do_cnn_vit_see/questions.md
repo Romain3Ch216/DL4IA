@@ -43,12 +43,25 @@ What can you tell about the activation maps in regards to the ViT attention maps
 
 Complete the function `get_activation_score`, and plot the first 10 images that most strongly activate the 2nd and 40th convolutional kernels of the last layer. Try other kernels.
 
+#### Question 6
+
+Which features do the 2nd and 40th convolutional kernels of the last layer of the ResNet activate?
+
 #### TODO 6
 
 Complete the function `get_attention_score`, and plot the first 5 images that most strongly activate the attention heads of the last layer.
 
-#### Question 6
+#### Question 7
 
 Comment the difference between ViTs and CNNs. Remember that neither one of them was trained on ImageNet, or on a supervised data set!
 
+#### TODO 7
+
+Complete the 
+
 What is the value of the Centered Kernal Alignment between representations of the ViT and of the ResNet?
+
+
+#### Bonus questions
+
+Are CNNs / ViTs sensitive to colors?
