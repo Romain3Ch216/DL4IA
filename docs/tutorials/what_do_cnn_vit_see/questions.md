@@ -73,7 +73,15 @@ Comment the similarity of embeddings across layers. Are there differences betwee
 
 #### TODO / Question 9
 
-How can we further compare the ViT and the ResNet? 
+How can we further compare the ViT and the ResNet?
+
+#### TODO 10
+
+Complete the function `resnet_receptive_field` to reproduce the Figure 6 of [], following the defintion of the effective receptive field in []. Then, do the same for ViTs by completing the functions `get_vit_center_embs`and `vit_receptive_field`. 
+
+#### Question 10
+
+What can you tell about the effective receptive fields of ResNets and ViTs?
 
 #### Bonus questions
 
