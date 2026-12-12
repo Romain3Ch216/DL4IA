@@ -1,0 +1,70 @@
+\begin{thebibliography}{}
+
+\bibitem[Bachmann et~al., 2023]{bachmann2023scaling}
+Bachmann, G., Anagnostidis, S., and Hofmann, T. (2023).
+\newblock Scaling mlps: A tale of inductive bias.
+\newblock {\em Advances in Neural Information Processing Systems},
+  36:60821--60840.
+
+\bibitem[{Dumoulin} and {Visin}, 2016]{dumoulin2016guide}
+{Dumoulin}, V. and {Visin}, F. (2016).
+\newblock {A guide to convolution arithmetic for deep learning}.
+\newblock {\em ArXiv e-prints}.
+
+\bibitem[He et~al., 2016]{he2016deep}
+He, K., Zhang, X., Ren, S., and Sun, J. (2016).
+\newblock Deep residual learning for image recognition.
+\newblock In {\em Proceedings of the IEEE conference on computer vision and
+  pattern recognition}, pages 770--778.
+
+\bibitem[Kolesnikov et~al., 2021]{Kolesnikov2021}
+Kolesnikov, A., Dosovitskiy, A., Weissenborn, D., Heigold, G., Uszkoreit, J.,
+  Beyer, L., Minderer, M., Dehghani, M., Houlsby, N., Gelly, S., Unterthiner,
+  T., and Zhai, X. (2021).
+\newblock An image is worth 16x16 words: Transformers for image recognition at
+  scale.
+
+\bibitem[LeCun et~al., 1989]{lecun1989backpropagation}
+LeCun, Y., Boser, B., Denker, J.~S., Henderson, D., Howard, R.~E., Hubbard, W.,
+  and Jackel, L.~D. (1989).
+\newblock Backpropagation applied to handwritten zip code recognition.
+\newblock {\em Neural computation}, 1(4):541--551.
+
+\bibitem[Luo et~al., 2016]{luo2016understanding}
+Luo, W., Li, Y., Urtasun, R., and Zemel, R. (2016).
+\newblock Understanding the effective receptive field in deep convolutional
+  neural networks.
+\newblock {\em Advances in neural information processing systems}, 29.
+
+\bibitem[Noroozi and Favaro, 2016]{noroozi2016unsupervised}
+Noroozi, M. and Favaro, P. (2016).
+\newblock Unsupervised learning of visual representations by solving jigsaw
+  puzzles.
+\newblock In {\em European conference on computer vision}, pages 69--84.
+  Springer.
+
+\bibitem[Raghu et~al., 2021]{raghu2021vision}
+Raghu, M., Unterthiner, T., Kornblith, S., Zhang, C., and Dosovitskiy, A.
+  (2021).
+\newblock Do vision transformers see like convolutional neural networks?
+\newblock {\em Advances in neural information processing systems},
+  34:12116--12128.
+
+\bibitem[Vaswani et~al., 2017]{vaswani2017}
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.~N.,
+  Kaiser, L., and Polosukhin, I. (2017).
+\newblock Attention is all you need.
+\newblock In {\em NIPS}.
+
+\bibitem[Wang and Wu, 2023]{wang2023theoretical}
+Wang, Z. and Wu, L. (2023).
+\newblock Theoretical analysis of the inductive biases in deep convolutional
+  networks.
+\newblock {\em Advances in Neural Information Processing Systems},
+  36:74289--74338.
+
+\bibitem[Zhang et~al., 2017]{Zhang2017}
+Zhang, C., Bengio, S., Hardt, M., Recht, B., and Vinyals, O. (2017).
+\newblock Understanding deep learning requires rethinking generalization.
+
+\end{thebibliography}

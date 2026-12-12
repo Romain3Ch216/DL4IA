@@ -1,0 +1,3 @@
+\beamer@sectionintoc {1}{Inductive Biases for Vision Models?}{3}{0}{1}
+\beamer@sectionintoc {2}{Receptive Fields of Vision Models}{16}{0}{2}
+\beamer@sectionintoc {3}{Comparison of CNNs and ViTs}{21}{0}{3}
