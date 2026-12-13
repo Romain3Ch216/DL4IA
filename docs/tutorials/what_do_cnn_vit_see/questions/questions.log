@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.20)  7 DEC 2026 16:49
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.20)  13 DEC 2026 18:25
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -601,17 +601,24 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 104.
- [1
+
+Overfull \hbox (28.32172pt too wide) in paragraph at lines 114--116
+\T1/lmr/m/n/10.95 (-20) respect to the [CLS] token. Complete the functions \T1/
+lmtt/m/n/10.95 apply_self_attention \T1/lmr/m/n/10.95 (-20) and \T1/lmtt/m/n/10
+.95 get_self_attention\T1/lmr/m/n/10.95 (-20) . 
+ []
+
+[1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-ec.enc}] [2]
-Overfull \hbox (55.70532pt too wide) in paragraph at lines 177--178
+Overfull \hbox (55.70532pt too wide) in paragraph at lines 178--179
 []\T1/lmr/bx/n/10.95 (-20) TODO 7. \T1/lmr/m/n/10.95 (-20) Complete the functio
 ns \T1/lmtt/m/n/10.95 centered_gram_matrix\T1/lmr/m/n/10.95 (-20) , \T1/lmtt/m/
 n/10.95 hilbert_schmidt_independence_criterion\T1/lmr/m/n/10.95 (-20) ,
  []
 
-[3] [4] (./questions.aux)
+[3] [4] [5] (./questions.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -620,23 +627,23 @@ Package rerunfilecheck Info: File `questions.out' has not changed.
 (rerunfilecheck)             Checksum: C78D6B6B652C71F5537D5EF6AA13B8DD;1911.
  ) 
 Here is how much of TeX's memory you used:
- 14585 strings out of 474222
- 227500 string characters out of 5748733
+ 14586 strings out of 474222
+ 227506 string characters out of 5748733
  1933975 words of memory out of 5000000
  36514 multiletter control sequences out of 15000+600000
  609318 words of font info for 115 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,6n,79p,1006b,606s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,6n,79p,1006b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbxi10.pfb></
 usr/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1
 /public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/sh
 are/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public
 /lm/lmtt10.pfb>
-Output written on questions.pdf (4 pages, 220343 bytes).
+Output written on questions.pdf (5 pages, 221047 bytes).
 PDF statistics:
- 141 PDF objects out of 1000 (max. 8388607)
- 117 compressed objects within 2 object streams
- 39 named destinations out of 1000 (max. 500000)
+ 145 PDF objects out of 1000 (max. 8388607)
+ 120 compressed objects within 2 object streams
+ 40 named destinations out of 1000 (max. 500000)
  27201 words of extra memory for PDF output out of 29859 (max. 10000000)
 
