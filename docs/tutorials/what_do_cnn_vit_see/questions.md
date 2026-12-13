@@ -34,7 +34,7 @@ Complete the function `n_params`. Iterate over the model parameters with the `pa
 
 #### Question 1
 
-How many parameters does the ViT have?
+How many parameters does the ViT have? Which parts of the ViT mainly account for the high number of parameters?
 
 #### Question 2
 
@@ -42,7 +42,7 @@ What will be the size of the attention maps?
 
 #### TODO 2
 
-Complete the functions `apply_self_attention` and `get_self_attention`.
+A common and natural way to inspect the model is to visualize the ViT attention with respect to the [CLS] token. Complete the functions `apply_self_attention` and `get_self_attention`. 
 
 #### Question 3
 
