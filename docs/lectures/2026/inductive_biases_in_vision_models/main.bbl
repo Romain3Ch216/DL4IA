@@ -24,6 +24,12 @@ Kolesnikov, A., Dosovitskiy, A., Weissenborn, D., Heigold, G., Uszkoreit, J.,
 \newblock An image is worth 16x16 words: Transformers for image recognition at
   scale.
 
+\bibitem[Kornblith et~al., 2019]{kornblith2019similarity}
+Kornblith, S., Norouzi, M., Lee, H., and Hinton, G. (2019).
+\newblock Similarity of neural network representations revisited.
+\newblock In {\em International conference on machine learning}, pages
+  3519--3529. PMlR.
+
 \bibitem[LeCun et~al., 1989]{lecun1989backpropagation}
 LeCun, Y., Boser, B., Denker, J.~S., Henderson, D., Howard, R.~E., Hubbard, W.,
   and Jackel, L.~D. (1989).

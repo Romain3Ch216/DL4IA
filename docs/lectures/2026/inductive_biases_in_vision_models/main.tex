@@ -85,13 +85,14 @@
 \usepackage{enumitem}
 \usepackage{subcaption}
 \usepackage{makecell}
-\usefonttheme[onlymath]{serif}
+% \usefonttheme[onlymath]{serif}
 \usepackage{booktabs}
 \usepackage{mathabx}
 \usepackage{amssymb}
 \usepackage{bbold}
 \usepackage{tikz}
 \usetikzlibrary{shapes, arrows.meta}
+\usepackage{amsmath}
 %\usepackage{comment}
 
 \newcommand{\X}{\boldsymbol{X}}
@@ -204,7 +205,7 @@
 %      }{}
 %\DeclareSymbolFont{matha}{U}{matha}{m}{n}
 
-\setbeamercovered{transparent}
+%\setbeamercovered{transparent}
 \setbeamertemplate{headline}{}
 
 \newcommand{\ft}[1]{\let\thefootnote\relax\footnote{\leftskip=0pt\rightskip=0pt\parindent=0pt\small{#1}}}
@@ -448,7 +449,7 @@ $^1$The illustration of the Transformer encoder was inspired by \cite{vaswani201
 
 \begin{figure}
 	\center
-	\includegraphics[width=0.7\textwidth]{figures/receptive_field.png}
+	\includegraphics[width=0.5\textwidth]{figures/receptive_field.png}
 	\caption{Illustration of the receptive field of CNNs. Source: \url{https://www.baeldung.com/cs/cnn-receptive-field-size}}
 \end{figure}	
 
@@ -493,21 +494,68 @@ For further illustrations and derivations of receptive fields in modern CNN arch
 
 \begin{figure}
 	\center
-	\includegraphics[width=0.6\textwidth]{figures/rf_acc_imagenet.png}
-	\caption{\textbf{ImageNet accuracy of different CNNs against the size of their receptive fields.} Source: \url{ogarithmic relationship between classification accuracy and receptive field size}}
+	\includegraphics[width=0.4\textwidth]{figures/rf_acc_imagenet.png}
+	\caption{\textbf{ImageNet accuracy of different CNNs against the size of their receptive fields.} Source: \url{https://distill.pub/2019/computing-receptive-fields/}}
 \end{figure}
 
 \end{frame}
 %-------------------------------------------------------------
 \section{Comparison of CNNs and ViTs}
+\frame{\tableofcontents[currentsection]}
 %-------------------------------------------------------------
+\begin{frame}{Comparing neural network representations}
 
-% How to compare neural networks?
+Let $X \in \mathbb{R}^{N \times d_1}$ denote a matrix of activations of $d_1$ neurons for $n$ examples, and $Y \in \mathbb{R}^{n \times d_2}$ denote a matrix of activations of $d_2$ neurons for the same $n$ examples. \vspace{0.2cm}
+
+$\blacktriangleright$ How to compare the representations computed by different neural networks?
+\begin{itemize}[label=$\bullet$]
+	\item<2-> \textbf{Linear regression} between the features $X$ and  $Y$.
+	\item<3-> \textbf{Canonical Correlation Analysis} (CCA) aims to "[investigate] the relationships between two sets of variables"\footnote{ Knapp, T. R. (1978). "Canonical correlation analysis: A general parametric significance-testing system". Psychological Bulletin. 85 (2): 410–416. doi:10.1037/0033-2909.85.2.410}. It finds two bases such that, when the original features are projected onto these bases, the correlation between features is maximized. For $1 \leq i \leq d_1$, the $i^{th}$ canonical correlation coefficient $\rho_i$ is given by:
+\begin{align*}
+	\rho_i & = \max_{\boldsymbol{w}^i_X, \boldsymbol{w}^i_Y}  \text{corr}(X \boldsymbol{w}^i_X, Y \boldsymbol{w}^i_Y) \\
+	& \text{subject to} \quad  \forall j < i, X \boldsymbol{w}^i_X \perp X \boldsymbol{w}^j_X \\
+	& \quad \quad \quad \quad \quad \forall j < i, Y \boldsymbol{w}^i_Y \perp Y \boldsymbol{w}^j_Y
+\end{align*}
+Similarity is given by the mean $\bar{\rho}_{CCA} = \frac{\sum_{i=1}^{d_1} \rho_i}{d_1}$.
+\end{itemize}
+
+\end{frame}
+%-------------------------------------------------------------
+\begin{frame}{Comparing neural network representations II}
+
+\begin{itemize}[label=$\bullet$]
+	\item \textbf{Centered Kernel Alignment} (CKA) \cite{kornblith2019similarity}. \\
+	Idea: "One can first measure the \textbf{similarity between every pair of examples in each representation separately}, and then \textbf{compare the similarity structures.}" \vspace{0.2cm}
+	
+	Let $K_{ij} = k(X_i, X_j)$ and $L_{ij} = l(Y_i, Y_j)$ where $k$ and $l$ denote two kernels. \vspace{0.2cm}
+	
+	\textbf{CKA uses the Hilbert-Schmidt Independence Criterion to measure the similarity between two similarity structures}:
+	\begin{align*}
+		% CKA(K, L) = \frac{\text{vec}(K)^T\text{vec}(L)}{\sqrt{\text{vec}(K)^T\text{vec}(K)}\sqrt{\text{vec}(L)^T\text{vec}(L)}}.
+		\mathrm{CKA}(K, L) = \frac{\mathrm{HSIC}(K, L)}{\sqrt{\mathrm{HSIC}(K, K)\mathrm{HSIC}(L, L)}}
+	\end{align*}
+	The normalization makes CKA invariant to isotropic scaling. \vspace{0.2cm}
+	
+	 For linear kernels $k(\boldsymbol{x}, \boldsymbol{y}) = l(\boldsymbol{x}, \boldsymbol{y}) = \boldsymbol{x}^T\boldsymbol{y}$, HSIC is the dot product between $K$ and $L$ flattened into column vectors, and $K$ and $L$ are simply the centered Gram matrices of $X$ and $Y$. 
+	
+\end{itemize}
+
+\ft{\cite{kornblith2019similarity} Similarity of neural network representations revisited. ICML 2019.}
+\end{frame}
+%-------------------------------------------------------------
 
 %-------------------------------------------------------------
 \begin{frame}{Objectives of the practical work}
 
+\begin{itemize}[label=$\bullet$]
+	\item Dive into the architectures of CNNs and ViTs to understand how they work,
+	\item Visualize the parameters and the outputs of CNNs and ViTs to get an intuition on how they process images,
+	\item Compare how CNNs and ViTs represent the data.
+\end{itemize}
 
+\vspace{0.2cm}
+
+Let's start coding: \url{https://dl4ia.readthedocs.io/en/latest/tutorials/what_do_cnn_vit_see/what_do_cnns_and_vits_see.html}
 
 \end{frame}
 %-------------------------------------------------------------
