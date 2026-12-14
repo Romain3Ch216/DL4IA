@@ -32,6 +32,7 @@ Schedule (Second edition, 2027)
 Lectures
 ----------
 
+- `Neural Networks for Image Analysis <https://raw.githubusercontent.com/Romain3Ch216/DL4IA/main/docs/lectures/2026/inductive_biases_in_vision_models/main.pdf>`_
 
 .. toctree::
    :caption: Tutorials
