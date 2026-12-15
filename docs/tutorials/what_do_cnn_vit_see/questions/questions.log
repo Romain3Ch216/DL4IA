@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.20)  13 DEC 2026 18:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.2.20)  15 DEC 2026 12:44
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -462,15 +462,15 @@ LaTeX Font Info:    ... okay on input line 76.
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(73.97733pt, 449.55322pt, 73.97733pt)
-* v-part:(T,H,B)=(73.97733pt, 697.0922pt, 73.97733pt)
+* h-part:(L,W,R)=(56.9055pt, 483.69687pt, 56.9055pt)
+* v-part:(T,H,B)=(56.9055pt, 731.23584pt, 56.9055pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=449.55322pt
-* \textheight=697.0922pt
-* \oddsidemargin=1.70734pt
-* \evensidemargin=1.70734pt
-* \topmargin=-35.29266pt
+* \textwidth=483.69687pt
+* \textheight=731.23584pt
+* \oddsidemargin=-15.36449pt
+* \evensidemargin=-15.36449pt
+* \topmargin=-52.36449pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=11.0pt
@@ -601,24 +601,17 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 LaTeX Font Info:    External font `lmex10' loaded for size
 (Font)              <10.95> on input line 104.
-
-Overfull \hbox (28.32172pt too wide) in paragraph at lines 114--116
-\T1/lmr/m/n/10.95 (-20) respect to the [CLS] token. Complete the functions \T1/
-lmtt/m/n/10.95 apply_self_attention \T1/lmr/m/n/10.95 (-20) and \T1/lmtt/m/n/10
-.95 get_self_attention\T1/lmr/m/n/10.95 (-20) . 
- []
-
-[1
+ [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
 dvips/lm/lm-ec.enc}] [2]
-Overfull \hbox (55.70532pt too wide) in paragraph at lines 178--179
+Overfull \hbox (21.56168pt too wide) in paragraph at lines 178--179
 []\T1/lmr/bx/n/10.95 (-20) TODO 7. \T1/lmr/m/n/10.95 (-20) Complete the functio
 ns \T1/lmtt/m/n/10.95 centered_gram_matrix\T1/lmr/m/n/10.95 (-20) , \T1/lmtt/m/
 n/10.95 hilbert_schmidt_independence_criterion\T1/lmr/m/n/10.95 (-20) ,
  []
 
-[3] [4] [5] (./questions.aux)
+[3] [4] (./questions.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -627,23 +620,23 @@ Package rerunfilecheck Info: File `questions.out' has not changed.
 (rerunfilecheck)             Checksum: C78D6B6B652C71F5537D5EF6AA13B8DD;1911.
  ) 
 Here is how much of TeX's memory you used:
- 14586 strings out of 474222
- 227506 string characters out of 5748733
- 1933975 words of memory out of 5000000
+ 14579 strings out of 474222
+ 227446 string characters out of 5748733
+ 1934975 words of memory out of 5000000
  36514 multiletter control sequences out of 15000+600000
- 609318 words of font info for 115 fonts, out of 8000000 for 9000
+ 609083 words of font info for 112 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,6n,79p,1006b,587s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,6n,79p,1006b,604s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbxi10.pfb></
 usr/share/texmf/fonts/type1/public/lm/lmcsc10.pfb></usr/share/texmf/fonts/type1
 /public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/sh
 are/texmf/fonts/type1/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public
 /lm/lmtt10.pfb>
-Output written on questions.pdf (5 pages, 221047 bytes).
+Output written on questions.pdf (4 pages, 220699 bytes).
 PDF statistics:
- 145 PDF objects out of 1000 (max. 8388607)
- 120 compressed objects within 2 object streams
- 40 named destinations out of 1000 (max. 500000)
+ 142 PDF objects out of 1000 (max. 8388607)
+ 118 compressed objects within 2 object streams
+ 39 named destinations out of 1000 (max. 500000)
  27201 words of extra memory for PDF output out of 29859 (max. 10000000)
 
