@@ -42,7 +42,7 @@ What will be the size of the attention maps?
 
 #### TODO 2
 
-A common and natural way to inspect the model is to visualize the ViT attention with respect to the [CLS] token. Complete the functions `apply_self_attention` and `get_self_attention`. 
+A common and natural way to inspect the model is to visualize the ViT attention with respect to the [CLS] token. Complete the functions `compute_attention` and `get_self_attention`.
 
 #### Question 3
 
