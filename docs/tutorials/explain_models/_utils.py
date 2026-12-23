@@ -7,7 +7,7 @@ import cv2
 
 import matplotlib.pyplot as plt
 
-from typing import Tuple
+from typing import Tuple, List
 
 def read_image(image_path: str) -> NDArray[np.uint8]:
     """Credit: github.com/xevolesi/alexnet_pytorch/blob/master/source/datasets/utils.py
@@ -15,6 +15,17 @@ def read_image(image_path: str) -> NDArray[np.uint8]:
     image = cv2.imread(image_path)
     image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
     return image
+
+
+def normalize(x: torch.Tensor, mean: List = [0.485, 0.456, 0.406], std: List = [0.229, 0.224, 0.225]) -> torch.Tensor:
+    """
+    Normalize images for deep networks.
+
+    Args:
+        x: input image of shape (channels, height, width)
+    """
+    normalize_rgb = T.Normalize(mean, std)
+    return normalize_rgb(x)
 
 
 def show_samples_per_class(
