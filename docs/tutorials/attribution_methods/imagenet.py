@@ -31,7 +31,10 @@ class ImageNet(Dataset):
         
         self.transform = None
 
-        self.labels = map_ilsvrc2010_to_alexnet(GROUND_TRUTH, DEVKIT_META)
+        try:
+            self.labels = np.load('ILSVRC2010_validation_labels_0_999.npy')
+        except:
+            self.labels = map_ilsvrc2010_to_alexnet(GROUND_TRUTH, DEVKIT_META)
 
     def __len__(self):
         return len(self.files)
