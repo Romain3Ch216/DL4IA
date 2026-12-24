@@ -1,5 +1,5 @@
 Deep Learning for Image Analysis @ AgroParisTech
-===========================================
+================================================
 
 Welcome to the lectures and tutorials on deep learning for image analysis organized at AgroParisTech as part of 
 the IODAA master's program! This page is under construction. It will host the lectures and tutorials given
@@ -8,7 +8,7 @@ we expect some errors, bugs and issues. Please, send feedback at romain dot thor
 
 
 Schedule (Second edition, 2027)
-----------------------------------------
+-------------------------------
 
 +--------------------------------------------+--------------------------------------------------------------------------+
 | **Date**                                   | **Lectures / Tutorials**                                                 |
