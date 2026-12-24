@@ -39,6 +39,7 @@ Lectures
    :maxdepth: 1
 
    tutorials/what_do_cnn_vit_see/what_do_cnns_and_vits_see.ipynb
+   tutorials/attribution_methods/attribution_methods.ipynb
 
 The tutorials are based on recent publications in top-tier scientific journals or conferences. 
 They reproduce parts or variants of their numerical experiments.
