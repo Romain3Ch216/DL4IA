@@ -1,0 +1,14 @@
+exp_folder: /home/romain/Documents/agro_paris_tech/cours/IODAA/iodaa_tds/exp_fig_3/
+
+# Data
+kspace_shape:
+acceleration_factor:
+
+# Model
+model:
+  nc: 5
+  nd: 5
+  nf: 64
+  kernel_size: 3
+  noise_level:
+res_dir:
